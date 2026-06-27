@@ -5,6 +5,7 @@ ans = random.randint(1,100)
 
 print("Guess an integer between 1 and 100")
 
+# Handle invalid user input as well as inputs going less than 0 or more than 100
 try:
     while True:
         # Ask for user input
